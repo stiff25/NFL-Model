@@ -4,21 +4,21 @@
     "ats": 0.64,
     "ats_research": 0.64
   },
-  "updated_utc": "2026-12-03T10:20:40Z",
+  "updated_utc": "2026-12-04T17:02:33Z",
   "2026_live": {
     "pickem_all": {
       "wins": 80,
-      "losses": 33,
+      "losses": 34,
       "pushes": 0,
-      "bets": 113,
-      "pct": 0.7079646017699115
+      "bets": 114,
+      "pct": 0.7017543859649122
     },
     "pickem_qualified": {
       "wins": 57,
-      "losses": 19,
+      "losses": 20,
       "pushes": 0,
-      "bets": 76,
-      "pct": 0.75
+      "bets": 77,
+      "pct": 0.7402597402597403
     },
     "pickem_strong": {
       "wins": 26,
