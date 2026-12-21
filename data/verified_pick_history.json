@@ -5638,7 +5638,12 @@
     "ats_action": "PASS ATS",
     "ats_signal": "PASS",
     "candidate_upset": false,
-    "verified_pre_kickoff": true
+    "verified_pre_kickoff": true,
+    "actual_home_score": 21.0,
+    "actual_away_score": 22.0,
+    "pickem_result": "LOSS",
+    "market_result": "LOSS",
+    "model_only_result": "LOSS"
   },
   {
     "game_id": "2026_15_BAL_PIT",
@@ -5671,7 +5676,10 @@
     "ats_action": "BET HOME SPREAD",
     "ats_signal": "STRONG",
     "candidate_upset": false,
-    "verified_pre_kickoff": true
+    "verified_pre_kickoff": true,
+    "actual_home_score": 13.0,
+    "actual_away_score": 13.0,
+    "ats_result": "LOSS"
   },
   {
     "game_id": "2026_15_CIN_CAR",
@@ -5704,7 +5712,13 @@
     "ats_action": "BET HOME SPREAD",
     "ats_signal": "QUALIFIED",
     "candidate_upset": false,
-    "verified_pre_kickoff": true
+    "verified_pre_kickoff": true,
+    "actual_home_score": 45.0,
+    "actual_away_score": 20.0,
+    "pickem_result": "LOSS",
+    "market_result": "LOSS",
+    "model_only_result": "LOSS",
+    "ats_result": "WIN"
   },
   {
     "game_id": "2026_15_CLE_NYG",
@@ -5737,7 +5751,13 @@
     "ats_action": "BET AWAY SPREAD",
     "ats_signal": "STRONG",
     "candidate_upset": false,
-    "verified_pre_kickoff": true
+    "verified_pre_kickoff": true,
+    "actual_home_score": 21.0,
+    "actual_away_score": 13.0,
+    "pickem_result": "WIN",
+    "market_result": "WIN",
+    "model_only_result": "LOSS",
+    "ats_result": "LOSS"
   },
   {
     "game_id": "2026_15_IND_TEN",
@@ -5770,7 +5790,13 @@
     "ats_action": "BET AWAY SPREAD",
     "ats_signal": "STRONG",
     "candidate_upset": true,
-    "verified_pre_kickoff": true
+    "verified_pre_kickoff": true,
+    "actual_home_score": 20.0,
+    "actual_away_score": 14.0,
+    "pickem_result": "WIN",
+    "market_result": "WIN",
+    "model_only_result": "LOSS",
+    "ats_result": "LOSS"
   },
   {
     "game_id": "2026_15_JAX_HOU",
@@ -5803,7 +5829,13 @@
     "ats_action": "BET AWAY SPREAD",
     "ats_signal": "STRONG",
     "candidate_upset": true,
-    "verified_pre_kickoff": true
+    "verified_pre_kickoff": true,
+    "actual_home_score": 10.0,
+    "actual_away_score": 16.0,
+    "pickem_result": "LOSS",
+    "market_result": "LOSS",
+    "model_only_result": "WIN",
+    "ats_result": "WIN"
   },
   {
     "game_id": "2026_15_MIA_GB",
@@ -5836,7 +5868,13 @@
     "ats_action": "BET AWAY SPREAD",
     "ats_signal": "STRONG",
     "candidate_upset": false,
-    "verified_pre_kickoff": true
+    "verified_pre_kickoff": true,
+    "actual_home_score": 28.0,
+    "actual_away_score": 7.0,
+    "pickem_result": "WIN",
+    "market_result": "WIN",
+    "model_only_result": "WIN",
+    "ats_result": "LOSS"
   },
   {
     "game_id": "2026_15_NO_TB",
@@ -5869,7 +5907,12 @@
     "ats_action": "PASS ATS",
     "ats_signal": "PASS",
     "candidate_upset": false,
-    "verified_pre_kickoff": true
+    "verified_pre_kickoff": true,
+    "actual_home_score": 20.0,
+    "actual_away_score": 32.0,
+    "pickem_result": "LOSS",
+    "market_result": "LOSS",
+    "model_only_result": "LOSS"
   },
   {
     "game_id": "2026_15_NYJ_ARI",
@@ -5902,7 +5945,13 @@
     "ats_action": "BET HOME SPREAD",
     "ats_signal": "STRONG",
     "candidate_upset": false,
-    "verified_pre_kickoff": true
+    "verified_pre_kickoff": true,
+    "actual_home_score": 14.0,
+    "actual_away_score": 35.0,
+    "pickem_result": "WIN",
+    "market_result": "WIN",
+    "model_only_result": "LOSS",
+    "ats_result": "LOSS"
   },
   {
     "game_id": "2026_15_DAL_LA",
@@ -5935,7 +5984,11 @@
     "ats_action": "PASS ATS",
     "ats_signal": "PASS",
     "candidate_upset": false,
-    "verified_pre_kickoff": true
+    "verified_pre_kickoff": true,
+    "actual_home_score": 30.0,
+    "actual_away_score": 23.0,
+    "pickem_result": "WIN",
+    "model_only_result": "WIN"
   },
   {
     "game_id": "2026_15_DEN_LV",
@@ -5968,7 +6021,13 @@
     "ats_action": "BET AWAY SPREAD",
     "ats_signal": "STRONG",
     "candidate_upset": false,
-    "verified_pre_kickoff": true
+    "verified_pre_kickoff": true,
+    "actual_home_score": 30.0,
+    "actual_away_score": 31.0,
+    "pickem_result": "WIN",
+    "market_result": "WIN",
+    "model_only_result": "WIN",
+    "ats_result": "LOSS"
   },
   {
     "game_id": "2026_15_DET_MIN",
@@ -6001,7 +6060,13 @@
     "ats_action": "BET AWAY SPREAD",
     "ats_signal": "STRONG",
     "candidate_upset": false,
-    "verified_pre_kickoff": true
+    "verified_pre_kickoff": true,
+    "actual_home_score": 24.0,
+    "actual_away_score": 27.0,
+    "pickem_result": "LOSS",
+    "market_result": "LOSS",
+    "model_only_result": "WIN",
+    "ats_result": "WIN"
   },
   {
     "game_id": "2026_15_NE_KC",
@@ -6012,16 +6077,16 @@
     "away_team": "NE",
     "kickoff_utc": "2026-12-22T01:15:00Z",
     "kickoff_source": "odds_api_commence_time",
-    "prediction_observed_utc": "2026-12-20T14:35:52Z",
-    "quote_observed_utc": "2026-12-20T14:35:52Z",
-    "lead_minutes": 2079.13,
+    "prediction_observed_utc": "2026-12-21T17:56:55Z",
+    "quote_observed_utc": "2026-12-21T17:56:55Z",
+    "lead_minutes": 438.08,
     "lock_quality": "EARLY_PREGAME",
     "pick_home": 1,
     "pickem_pick": "KC",
     "pickem_signal": "STRONG",
     "pickem_method": "MARKET_FIRST_BLEND",
-    "confidence": 0.7657815840072361,
-    "model_home_prob": 0.602160010992341,
+    "confidence": 0.7660550711052019,
+    "model_home_prob": 0.6032539593842042,
     "market_home_prob": 0.8203221083455344,
     "market_favorite_pick_home": 1,
     "market_quote_usable": true,
@@ -6030,7 +6095,7 @@
     "ml_bookmaker": "playup",
     "spread_home": -10.5,
     "spread_bookmaker": "playup",
-    "projected_margin": 2.891064645326885,
+    "projected_margin": 2.8361026265249283,
     "ats_action": "BET AWAY SPREAD",
     "ats_signal": "STRONG",
     "candidate_upset": false,
