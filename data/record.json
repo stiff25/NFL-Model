@@ -4,50 +4,50 @@
     "ats": 0.64,
     "ats_research": 0.64
   },
-  "updated_utc": "2026-12-26T14:56:28Z",
+  "updated_utc": "2026-12-27T15:23:04Z",
   "2026_live": {
     "pickem_all": {
-      "wins": 111,
-      "losses": 50,
+      "wins": 112,
+      "losses": 51,
       "pushes": 0,
-      "bets": 161,
-      "pct": 0.6894409937888198
+      "bets": 163,
+      "pct": 0.6871165644171779
     },
     "pickem_qualified": {
-      "wins": 82,
-      "losses": 28,
+      "wins": 83,
+      "losses": 29,
       "pushes": 0,
-      "bets": 110,
-      "pct": 0.7454545454545455
+      "bets": 112,
+      "pct": 0.7410714285714286
     },
     "pickem_strong": {
-      "wins": 36,
-      "losses": 8,
+      "wins": 37,
+      "losses": 9,
       "pushes": 0,
-      "bets": 44,
-      "pct": 0.8181818181818182
+      "bets": 46,
+      "pct": 0.8043478260869565
     },
     "ats_qualified": {
       "wins": 39,
-      "losses": 48,
+      "losses": 49,
       "pushes": 1,
-      "bets": 87,
-      "pct": 0.4482758620689655
+      "bets": 88,
+      "pct": 0.4431818181818182
     },
     "ats_strong": {
       "wins": 26,
-      "losses": 30,
+      "losses": 31,
       "pushes": 1,
-      "bets": 56,
-      "pct": 0.4642857142857143
+      "bets": 57,
+      "pct": 0.45614035087719296
     },
     "market_first_comparison": {
-      "games": 147,
-      "market_wins": 101,
-      "model_wins": 101,
+      "games": 149,
+      "market_wins": 102,
+      "model_wins": 102,
       "net_correct_vs_favorites": 0,
-      "market_accuracy": 0.6870748299319728,
-      "model_accuracy_same_games": 0.6870748299319728,
+      "market_accuracy": 0.6845637583892618,
+      "model_accuracy_same_games": 0.6845637583892618,
       "note": "Identical game sample, frozen pre-kickoff bookmaker quotes and picks"
     }
   },
@@ -55,6 +55,6 @@
     "locked_games": 175,
     "archived_quotes": 161,
     "near_kickoff_locks": 45,
-    "verified_comparison_games": 147
+    "verified_comparison_games": 149
   }
 }
