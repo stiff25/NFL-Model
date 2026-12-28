@@ -6447,7 +6447,13 @@
     "ats_action": "BET AWAY SPREAD",
     "ats_signal": "STRONG",
     "candidate_upset": false,
-    "verified_pre_kickoff": true
+    "verified_pre_kickoff": true,
+    "actual_home_score": 23.0,
+    "actual_away_score": 20.0,
+    "pickem_result": "WIN",
+    "market_result": "WIN",
+    "model_only_result": "LOSS",
+    "ats_result": "LOSS"
   },
   {
     "game_id": "2026_16_LAC_MIA",
@@ -6597,7 +6603,13 @@
     "ats_action": "BET AWAY SPREAD",
     "ats_signal": "STRONG",
     "candidate_upset": false,
-    "verified_pre_kickoff": true
+    "verified_pre_kickoff": true,
+    "actual_home_score": 16.0,
+    "actual_away_score": 10.0,
+    "pickem_result": "WIN",
+    "market_result": "WIN",
+    "model_only_result": "LOSS",
+    "ats_result": "LOSS"
   },
   {
     "game_id": "2026_16_SF_KC",
@@ -6630,7 +6642,13 @@
     "ats_action": "BET AWAY SPREAD",
     "ats_signal": "STRONG",
     "candidate_upset": false,
-    "verified_pre_kickoff": true
+    "verified_pre_kickoff": true,
+    "actual_home_score": 20.0,
+    "actual_away_score": 9.0,
+    "pickem_result": "LOSS",
+    "market_result": "LOSS",
+    "model_only_result": "LOSS",
+    "ats_result": "LOSS"
   },
   {
     "game_id": "2026_16_JAX_DAL",
@@ -6663,7 +6681,12 @@
     "ats_action": "PASS ATS",
     "ats_signal": "PASS",
     "candidate_upset": false,
-    "verified_pre_kickoff": true
+    "verified_pre_kickoff": true,
+    "actual_home_score": 24.0,
+    "actual_away_score": 30.0,
+    "pickem_result": "WIN",
+    "market_result": "WIN",
+    "model_only_result": "WIN"
   },
   {
     "game_id": "2026_16_NYG_DET",
@@ -6674,27 +6697,27 @@
     "away_team": "NYG",
     "kickoff_utc": "2026-12-29T01:15:00Z",
     "kickoff_source": "odds_api_commence_time",
-    "prediction_observed_utc": "2026-12-27T21:24:35Z",
-    "quote_observed_utc": "2026-12-27T21:24:34Z",
-    "lead_minutes": 1670.42,
+    "prediction_observed_utc": "2026-12-28T19:03:52Z",
+    "quote_observed_utc": "2026-12-28T19:03:52Z",
+    "lead_minutes": 371.13,
     "lock_quality": "EARLY_PREGAME",
     "pick_home": 1,
     "pickem_pick": "DET",
-    "pickem_signal": "QUALIFIED",
+    "pickem_signal": "STRONG",
     "pickem_method": "MARKET_FIRST_BLEND",
-    "confidence": 0.7126014764463743,
-    "model_home_prob": 0.7403536463326844,
-    "market_home_prob": 0.7033507531509375,
+    "confidence": 0.7386161553546274,
+    "model_home_prob": 0.7414006792763908,
+    "market_home_prob": 0.7376879807140396,
     "market_favorite_pick_home": 1,
     "market_quote_usable": true,
-    "home_ml": -286.0,
-    "away_ml": 220.0,
+    "home_ml": -357.0,
+    "away_ml": 260.0,
     "ml_bookmaker": "playup",
-    "spread_home": -5.5,
+    "spread_home": -6.5,
     "spread_bookmaker": "playup",
-    "projected_margin": 8.172618287199914,
+    "projected_margin": 8.188505888889472,
     "ats_action": "BET HOME SPREAD",
-    "ats_signal": "STRONG",
+    "ats_signal": "QUALIFIED",
     "candidate_upset": false,
     "verified_pre_kickoff": true
   }
